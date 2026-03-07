@@ -1,6 +1,8 @@
-# Ignore everything except homework-java-ironschool
-/*
-!/homework-java-ironschool/
+# Ignore other projects, config, IDE files
+*.idea/
+lab6/
+solution-lab-2.02-maven/
+Documents/
 
 
 
