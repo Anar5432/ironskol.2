@@ -1,3 +1,11 @@
+# Ignore everything except homework-java-ironschool
+/*
+!/homework-java-ironschool/
+
+
+
+
+
 HELP.md
 target/
 .mvn/wrapper/maven-wrapper.jar
